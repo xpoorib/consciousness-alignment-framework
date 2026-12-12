@@ -6,7 +6,6 @@
   --paper: #f8faf7;
   font:
     15px "Manrope Variable",
-    "Vazirmatn Variable",
     sans-serif;
   color: var(--ink);
   background: var(--paper);
@@ -159,13 +158,6 @@ nav a:hover,
 .selected {
   border-color: var(--green);
 }
-.lang {
-  font-weight: 600;
-  gap: 7px;
-}
-.lang svg:last-of-type {
-  width: 14px;
-}
 .github {
   padding-inline-start: 21px;
   border-inline-start: 1px solid var(--line);
@@ -218,7 +210,6 @@ small {
   display: inline-block;
   font:
     12px "IBM Plex Mono",
-    "Vazirmatn Variable",
     monospace;
   color: var(--muted);
   white-space: nowrap;
@@ -227,7 +218,6 @@ h1,
 h2 {
   font:
     400 56px/1.05 "Instrument Serif",
-    "Vazirmatn Variable",
     serif;
   letter-spacing: -0.025em;
 }
@@ -489,23 +479,6 @@ footer .brand {
 footer img {
   width: 30px;
 }
-[dir="rtl"] .art {
-  right: auto;
-  left: -1%;
-}
-[dir="rtl"] :is(h1, h2, h3, small) {
-  font-family: "Vazirmatn Variable";
-  letter-spacing: 0;
-  line-height: 1.45;
-}
-[dir="rtl"] h1 {
-  font-weight: 650;
-  font-size: clamp(38px, 4vw, 58px);
-}
-[dir="rtl"] h2 {
-  font-size: 28px;
-  font-weight: 650;
-}
 @media (max-width: 1080px) {
   .wrap,
   main {
@@ -613,8 +586,7 @@ footer img {
   .hero .actions {
     margin-top: 20px;
   }
-  .art,
-  [dir="rtl"] .art {
+  .art {
     position: relative;
     left: auto;
     right: auto;
@@ -771,5 +743,73 @@ td {
 @media print {
   aside label {
     display: none;
+  }
+}
+.filters,
+.coverage {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr auto;
+  margin: 20px 0;
+}
+.coverage {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.coverage a {
+  display: block;
+  padding: 16px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.coverage a:hover {
+  border-color: var(--accent);
+}
+progress {
+  width: 100%;
+  height: 10px;
+  margin-top: 10px;
+  accent-color: var(--accent);
+}
+.jump {
+  display: inline-block;
+  padding: 2px 6px;
+  color: var(--green);
+  text-decoration: underline;
+}
+.jump:hover {
+  background: white;
+}
+dialog form button {
+  margin-top: 18px;
+}
+@media (max-width: 960px) {
+  .coverage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .filters,
+  .coverage {
+    grid-template-columns: 1fr;
+  }
+  .filters input {
+    min-width: 0;
+  }
+  .coverage {
+    gap: 8px;
+  }
+  .coverage a {
+    padding: 12px;
+  }
+}
+@media (max-width: 680px) {
+  .art:before {
+    inset: 0;
+  }
+  .art {
+    overflow: clip;
   }
 }

@@ -56,3 +56,18 @@ export function evaluate(record) {
     unverified: true,
   };
 }
+
+// Count documented answers, including inconclusive results, separately from support.
+export function coverage(record) {
+  const { complete } = evaluate(record);
+  return dimensions.map(([key, name]) => {
+    const members = group(key);
+    const documented = members.filter((id) => complete.includes(id)).length;
+    return { key, name, documented, total: members.length };
+  });
+}
+
+// An external decision about the source revision must not authorize a new one.
+export function duplicate(record, name) {
+  return { ...blank(name), answers: structuredClone(record.answers) };
+}
