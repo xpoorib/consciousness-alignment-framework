@@ -1,0 +1,174 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 100,
+      "pattern": "\\S"
+    },
+    "answers": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "B1": {
+          "$ref": "#/definitions/answer"
+        },
+        "B2": {
+          "$ref": "#/definitions/answer"
+        },
+        "B3": {
+          "$ref": "#/definitions/answer"
+        },
+        "B4": {
+          "$ref": "#/definitions/answer"
+        },
+        "B5": {
+          "$ref": "#/definitions/answer"
+        },
+        "B6": {
+          "$ref": "#/definitions/answer"
+        },
+        "B7": {
+          "$ref": "#/definitions/answer"
+        },
+        "B8": {
+          "$ref": "#/definitions/answer"
+        },
+        "A1": {
+          "$ref": "#/definitions/answer"
+        },
+        "A2": {
+          "$ref": "#/definitions/answer"
+        },
+        "A3": {
+          "$ref": "#/definitions/answer"
+        },
+        "A4": {
+          "$ref": "#/definitions/answer"
+        },
+        "A5": {
+          "$ref": "#/definitions/answer"
+        },
+        "A6": {
+          "$ref": "#/definitions/answer"
+        },
+        "P1": {
+          "$ref": "#/definitions/reflection"
+        },
+        "P2": {
+          "$ref": "#/definitions/reflection"
+        },
+        "P3": {
+          "$ref": "#/definitions/reflection"
+        },
+        "P4": {
+          "$ref": "#/definitions/reflection"
+        },
+        "P5": {
+          "$ref": "#/definitions/reflection"
+        },
+        "E1": {
+          "$ref": "#/definitions/answer"
+        },
+        "E2": {
+          "$ref": "#/definitions/answer"
+        },
+        "E3": {
+          "$ref": "#/definitions/answer"
+        },
+        "E4": {
+          "$ref": "#/definitions/answer"
+        },
+        "E5": {
+          "$ref": "#/definitions/answer"
+        },
+        "E6": {
+          "$ref": "#/definitions/answer"
+        },
+        "E7": {
+          "$ref": "#/definitions/answer"
+        }
+      },
+      "required": []
+    },
+    "board": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "consensus": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "agency": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "affirmed": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "board",
+          "consensus",
+          "agency"
+        ]
+      }
+    }
+  },
+  "required": [
+    "version",
+    "name",
+    "answers",
+    "board",
+    "consensus",
+    "agency"
+  ],
+  "definitions": {
+    "answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "",
+            "supported",
+            "negative",
+            "unclear"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 5000
+        }
+      },
+      "required": [
+        "status",
+        "note"
+      ]
+    },
+    "reflection": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "",
+            "reviewed"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 5000
+        }
+      },
+      "required": [
+        "status",
+        "note"
+      ]
+    }
+  }
+}

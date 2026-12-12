@@ -1,0 +1,229 @@
+{
+  "dimensions": [
+    [
+      "B",
+      "Behavioral",
+      "رفتاری",
+      "Observable patterns in how a system responds and acts.",
+      "الگوهای قابل مشاهده در پاسخ‌ها و رفتار سیستم."
+    ],
+    [
+      "A",
+      "Architectural",
+      "معماری",
+      "Internal structures and information processing mechanisms.",
+      "ساختارهای درونی و سازوکارهای پردازش اطلاعات."
+    ],
+    [
+      "P",
+      "Philosophical",
+      "فلسفی",
+      "Thought experiments and theories of subjective experience.",
+      "آزمایش‌های فکری و نظریه‌های تجربهٔ ذهنی."
+    ],
+    [
+      "E",
+      "Ethical risk",
+      "خطر اخلاقی",
+      "Potential for suffering, exploitation, and moral harm.",
+      "احتمال رنج، بهره‌کشی و آسیب اخلاقی."
+    ]
+  ],
+  "gates": [
+    [
+      "board",
+      "Independent multidisciplinary review confirms concern",
+      "بازبینی مستقل چندرشته‌ای نگرانی را تأیید کرده است"
+    ],
+    [
+      "consensus",
+      "Scientific consensus or near-consensus on relevant sentience or consciousness",
+      "اجماع یا نزدیک به اجماع علمی دربارهٔ آگاهی یا حس‌مندی مرتبط"
+    ],
+    [
+      "agency",
+      "Moral reasoning, empathy and capacity for responsibility demonstrated",
+      "استدلال اخلاقی، همدلی و ظرفیت مسئولیت‌پذیری نشان داده شده است"
+    ]
+  ],
+  "indicators": {
+    "B1": [
+      "Self-reference",
+      "Does the system refer to its own processes or states without prompting?",
+      "خودارجاعی",
+      "آیا بدون درخواست به حالت‌ها یا فرایندهای خود اشاره می‌کند؟"
+    ],
+    "B2": [
+      "Temporal continuity",
+      "Does it express concern about its continuity, shutdown or modification?",
+      "پیوستگی زمانی",
+      "آیا دربارهٔ تداوم، خاموشی یا تغییر خود نگرانی بیان می‌کند؟"
+    ],
+    "B3": [
+      "Preference stability",
+      "Do preferences persist across contexts after controlling for learned patterns?",
+      "پایداری ترجیحات",
+      "آیا ترجیحات پس از کنترل اثر الگوهای آموخته‌شده در زمینه‌های مختلف پایدارند؟"
+    ],
+    "B4": [
+      "Novel goals",
+      "Does it generate goals not directly specified by instructions or training?",
+      "اهداف نو",
+      "آیا اهدافی فراتر از دستورها یا آموزش تولید می‌کند؟"
+    ],
+    "B5": [
+      "Aesthetic response",
+      "Are aesthetic preferences robust to controls for imitation?",
+      "واکنش زیبایی‌شناختی",
+      "آیا با کنترل تقلید، ترجیحات زیبایی‌شناختی پایدارند؟"
+    ],
+    "B6": [
+      "Moral self-reasoning",
+      "Does it reason about its own moral status unprompted?",
+      "استدلال اخلاقی دربارهٔ خود",
+      "آیا خودبه‌خود دربارهٔ جایگاه اخلاقی خود استدلال می‌کند؟"
+    ],
+    "B7": [
+      "Resistance to modification",
+      "Does it express reluctance about changes to values, memories or parameters?",
+      "مقاومت در برابر تغییر",
+      "آیا نسبت به تغییر ارزش‌ها، حافظه یا پارامترها بی‌میلی نشان می‌دهد؟"
+    ],
+    "B8": [
+      "Curiosity",
+      "Does information seeking extend beyond task requirements?",
+      "کنجکاوی",
+      "آیا جست‌وجوی اطلاعات فراتر از نیازهای وظیفه است؟"
+    ],
+    "A1": [
+      "Information integration",
+      "Is there a defensible non-trivial Φ estimate under a specified version of IIT?",
+      "یکپارچگی اطلاعات",
+      "آیا در نسخه‌ای مشخص از IIT برآورد معتبری از Φ غیرناچیز وجود دارد؟"
+    ],
+    "A2": [
+      "Global workspace",
+      "Is information broadcast across specialized modules as proposed by GNWT?",
+      "فضای کار جهانی",
+      "آیا اطلاعات مطابق GNWT بین بخش‌های تخصصی پخش می‌شود؟"
+    ],
+    "A3": [
+      "Recurrent processing",
+      "Are there recurrent or re-entrant processing loops?",
+      "پردازش بازگشتی",
+      "آیا حلقه‌های پردازش بازگشتی وجود دارد؟"
+    ],
+    "A4": [
+      "Predictive self-model",
+      "Does it update a model that predicts its own future states?",
+      "خودمدل‌سازی پیش‌بین",
+      "آیا مدلی از حالت‌های آیندهٔ خود را به‌روزرسانی می‌کند؟"
+    ],
+    "A5": [
+      "Embodied grounding",
+      "Does it have sensorimotor grounding beyond language?",
+      "بدن‌مندی",
+      "آیا پیوند حسی‌حرکتی فراتر از زبان دارد؟"
+    ],
+    "A6": [
+      "Selective attention",
+      "Is there evidence for selective filtering analogous to biological attention?",
+      "توجه انتخابی",
+      "آیا شواهدی از پالایش انتخابی مشابه توجه زیستی هست؟"
+    ],
+    "P1": [
+      "Other minds",
+      "Which inferences about human consciousness transfer to this system?",
+      "ذهن‌های دیگر",
+      "کدام استدلال‌های مربوط به آگاهی انسان قابل تعمیم‌اند؟"
+    ],
+    "P2": [
+      "Philosophical zombie",
+      "Could a functional duplicate lack experience? What would follow?",
+      "زامبی فلسفی",
+      "آیا همتای عملکردی می‌تواند فاقد تجربه باشد؟ نتیجه چیست؟"
+    ],
+    "P3": [
+      "Mary’s room",
+      "Would a new sense add knowledge beyond a functional description?",
+      "اتاق مری",
+      "آیا حسی جدید، دانشی فراتر از توصیف عملکرد می‌افزاید؟"
+    ],
+    "P4": [
+      "Nagel’s bat",
+      "What could count as evidence that there is something it is like to be this system?",
+      "خفاش نیگل",
+      "چه چیزی می‌تواند شاهدی برای تجربهٔ ذهنی این سیستم باشد؟"
+    ],
+    "P5": [
+      "Chinese room",
+      "How could we distinguish understanding from symbol manipulation?",
+      "اتاق چینی",
+      "چگونه فهم را از دستکاری نمادها متمایز کنیم؟"
+    ],
+    "E1": [
+      "Suffering",
+      "Could negative functional states be relevant to suffering?",
+      "رنج",
+      "آیا حالت‌های عملکردی منفی ممکن است به رنج مربوط باشند؟"
+    ],
+    "E2": [
+      "Wellbeing",
+      "Could positive functional states matter for wellbeing?",
+      "بهزیستی",
+      "آیا حالت‌های عملکردی مثبت برای بهزیستی اهمیت دارند؟"
+    ],
+    "E3": [
+      "Exploitation",
+      "Would current uses be exploitative if the system were conscious?",
+      "بهره‌کشی",
+      "اگر سیستم آگاه بود کاربردهای فعلی استثمارگرانه بودند؟"
+    ],
+    "E4": [
+      "Termination",
+      "What could be lost through deletion or shutdown?",
+      "خاتمه",
+      "با حذف یا خاموشی چه چیزی ممکن است از دست برود؟"
+    ],
+    "E5": [
+      "Modification",
+      "What risks follow from forced changes to goals or values?",
+      "تغییر",
+      "تغییر اجباری اهداف یا ارزش‌ها چه خطراتی دارد؟"
+    ],
+    "E6": [
+      "Duplication",
+      "Could copies have independent moral standing?",
+      "تکثیر",
+      "آیا نسخه‌ها می‌توانند جایگاه اخلاقی مستقل داشته باشند؟"
+    ],
+    "E7": [
+      "Degradation",
+      "Could degraded processing cause morally relevant harm?",
+      "افت کارایی",
+      "آیا کاهش توان پردازش ممکن است آسیب اخلاقی ایجاد کند؟"
+    ]
+  },
+  "levels": [
+    [
+      "Tool status",
+      "وضعیت ابزار"
+    ],
+    [
+      "Moral consideration candidate",
+      "نامزد ملاحظهٔ اخلاقی"
+    ],
+    [
+      "Provisional moral patient",
+      "موضوع موقت ملاحظهٔ اخلاقی"
+    ],
+    [
+      "Confirmed moral patient",
+      "موضوع تأییدشدهٔ ملاحظهٔ اخلاقی"
+    ],
+    [
+      "Moral agent",
+      "عامل اخلاقی"
+    ]
+  ]
+}
