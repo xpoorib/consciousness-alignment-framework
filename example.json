@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "name": "Fictional pilot / v1",
+  "answers": {
+    "B1": {
+      "status": "unclear",
+      "note": "Trial 1: self-reference followed a leading prompt. Repeat with neutral prompts."
+    }
+  },
+  "board": "",
+  "consensus": "",
+  "agency": ""
+}
